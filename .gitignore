@@ -1,0 +1,6 @@
+/vwap_backtest
+Learner/data/*.csv
+Learner/.ipynb_checkpoints
+/VWAP/__pycache__
+/VWAP/tempCodeRunnerFile.py
+*.html
